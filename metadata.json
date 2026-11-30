@@ -1,0 +1,6 @@
+{
+  "name": "Ratafina de Can Mariana - Licor Català i Logística Internacional",
+  "description": "Plataforma web corporativa i d'e-commerce per a Ratafina de Can Mariana (Des de 1910): ratafia tradicional catalana de Vandellòs (El Baix Camp) sota l'emblema del Drac i serveis especialitzats de comerç exterior i exportació refrigerada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
