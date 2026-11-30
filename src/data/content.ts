@@ -31,5 +31,5 @@ export const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xppdgylz';
 
 export const APP_RELEASE = {
   date: '30/11/2026',
-  version: 'Versió 01',
+  version: 'Versió 1.1',
 };
