@@ -1,3 +1,6 @@
+import heroImageAsset from '../assets/images/hero_ratafina_logistics_1794252006476.jpg';
+import service3ImageAsset from '../assets/images/service_horeca_ratafina_pour_1794933302214.jpg';
+
 // Official Brand & Product Assets
 export const LOGO_DRAC = '/assets/aistudio/logo_ratafina_drac_daurat.png';
 export const LOGO_TYPOGRAPHY = '/assets/aistudio/image_14c80bc0.png';
@@ -8,10 +11,10 @@ export const TRADICIO_CLASSICA_IMAGE = '/assets/aistudio/Ratafina_de_Can_Mariana
 export const GRAN_RESERVA_DRAC_IMAGE = '/assets/aistudio/Ratafina_Drac_Negre__luxe_catal__5d056ee9.png';
 
 // Photography & Logistics Assets
-export const HERO_IMAGE = '/src/assets/images/hero_ratafina_logistics_1794252006476.jpg';
+export const HERO_IMAGE = heroImageAsset;
 export const SERVICE_1_IMAGE = '/assets/aistudio/tipos-de-almacen_9f69f578.jpg';
 export const SERVICE_2_IMAGE = '/assets/aistudio/ports_298e24b2.jpg';
-export const SERVICE_3_IMAGE = '/src/assets/images/service_horeca_ratafina_pour_1794933302214.jpg';
+export const SERVICE_3_IMAGE = service3ImageAsset;
 export const ABOUT_IMAGE = '/assets/aistudio/images_ea8a7a8e.jpg';
 
 export const COMPANY_INFO = {
@@ -31,5 +34,5 @@ export const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xppdgylz';
 
 export const APP_RELEASE = {
   date: '30/11/2026',
-  version: 'Versió 1.1',
+  version: 'Versió 1.2',
 };
